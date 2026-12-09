@@ -33,6 +33,10 @@
 
 Doğru cevaplarda soru kendiliğinden ilerler; yanlış cevapta doğru seçenek kısa süre gösterilir. Her doğru cevap yıldız ve seri puanı kazandırır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen resimler bir hak götürür. Her turda geniş resim havuzundan farklı görseller seçilir. Üç yanlışta kartlar karıştırılır ve yeni tur başlar.
 
+## Android'e uygulama olarak yükleme
+
+Minik Eller, Android Chrome üzerinden yüklenebilir. Oyunu HTTPS bağlantısından açıp tarayıcı menüsünde **Uygulamayı yükle** veya **Ana ekrana ekle** seçeneğine dokun. Yükledikten sonra ana ekrandaki simgesinden ayrı bir uygulama penceresinde açılır. İlk açılıştan sonra çevrimdışı da kullanılabilir.
+
 ## Oyna
 
 **Çevrim içi:** [Minik Eller’i tarayıcıda aç](https://ndonmez0922-gif.github.io/minik-eller/)
@@ -48,7 +52,9 @@ Oyun tek sayfada çalışır; telefon, tablet ve bilgisayar ekranlarına uyum sa
 - HTML, CSS ve saf JavaScript
 - Harici kütüphane veya hesap gerektirmez
 - Türkçe karakterlerle uyumlu harf ve kelime etkinlikleri
-- GitHub Pages üzerinden yayın
+- GitHub Pages üzerinden HTTPS yayın
+- Android için yüklenebilir PWA manifesti ve ikonlar
+- Service worker ile çevrimdışı çalışma
 
 ## Katkı ve kullanım
 
