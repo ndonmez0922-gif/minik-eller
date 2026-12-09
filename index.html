@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minik Öğrenenler</title>
+<style>
+:root{--ink:#28324b;--paper:#fffdf7;--pink:#ff8298;--blue:#70c9ef;--yellow:#ffd75e;--green:#7cd9a5;--purple:#a895ef}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#fff6dc,#f4edff 55%,#eafaff);font-family:"Trebuchet MS",system-ui,sans-serif;color:var(--ink);display:flex;justify-content:center;padding:22px}
+.app{width:min(920px,100%);background:var(--paper);border:5px solid white;border-radius:32px;box-shadow:0 18px 55px #5d56831c;padding:clamp(18px,4vw,36px);align-self:center}
+header{text-align:center}.sun{font-size:42px;display:block}h1{font-size:clamp(28px,5vw,44px);margin:4px 0;color:#6456a6}header p{margin:0 0 24px;color:#66708b;font-size:17px}
+.tabs{display:flex;justify-content:center;gap:12px;margin-bottom:20px}.tab{border:0;border-radius:18px;padding:13px 22px;font-weight:800;font-size:18px;color:var(--ink);cursor:pointer;background:#eeeaf9;transition:.15s}.tab.active{background:var(--purple);color:white;transform:translateY(-2px);box-shadow:0 5px 0 #8575d2}.tab:hover{filter:brightness(.98)}
+.panel{border-radius:26px;background:#f5f2ff;padding:clamp(18px,4vw,30px);text-align:center;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center}.prompt{font-weight:800;font-size:clamp(20px,3vw,25px);margin:0 0 20px}.big{font-size:clamp(88px,20vw,150px);line-height:1;margin:2px 0 20px;color:#6456a6;text-shadow:0 5px 0 #ded8ff}.choices{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.choice{min-width:76px;min-height:72px;border:0;border-radius:20px;background:white;color:var(--ink);font-size:32px;font-weight:900;box-shadow:0 5px 0 #d9d5e8;cursor:pointer;padding:8px 18px;transition:transform .12s,box-shadow .12s}.choice:hover{transform:translateY(-3px);box-shadow:0 8px 0 #d9d5e8}.choice:active{transform:translateY(2px);box-shadow:0 2px 0 #d9d5e8}.choice:focus-visible,.tab:focus-visible,.next:focus-visible{outline:4px solid #333;outline-offset:3px}
+.feedback{height:34px;margin:17px 0 0;font-size:21px;font-weight:900}.feedback.good{color:#25875a}.feedback.try{color:#c77423}.next{border:0;border-radius:16px;background:var(--yellow);color:#594820;font-size:17px;font-weight:900;padding:12px 20px;cursor:pointer;box-shadow:0 4px 0 #e9bd40;margin-top:6px}.next:hover{transform:translateY(-1px)}.score{margin-top:18px;font-weight:800;color:#77809a}.stars{color:#efae28;letter-spacing:4px}.hint{font-size:14px;color:#737d95;margin:15px 0 0}
+@media(max-width:520px){body{padding:10px}.app{border-radius:24px}.tab{flex:1;padding:12px 8px;font-size:16px}.panel{min-height:350px}.choice{min-width:65px;min-height:65px}}
+</style>
+</head>
+<body>
+<main class="app">
+<header><span class="sun" aria-hidden="true">🌈</span><h1>Minik Öğrenenler</h1><p>Sayıları ve harfleri keşfetmeye hazır mısın?</p></header>
+<nav class="tabs" aria-label="Etkinlik seç"><button class="tab active" data-mode="number">🔢 Sayılar</button><button class="tab" data-mode="letter">🔤 Harfler</button></nav>
+<section class="panel" aria-live="polite">
+<p class="prompt" id="prompt">Kaç tane yıldız var?</p><div class="big" id="question">⭐⭐⭐</div><div class="choices" id="choices"></div><p class="feedback" id="feedback" aria-live="assertive"></p><button class="next" id="next">Yeni soru ✨</button>
+</section>
+<div class="score">Doğru cevaplar: <span class="stars" id="score">0 ⭐</span></div>
+<p class="hint">Bir cevaba dokun ya da tıkla. İstediğin zaman yeni soru seçebilirsin!</p>
+</main>
+<script>
+const letters=['A','E','İ','O','U','L','M','N','K','T','S','B','D','R'];
+const emojis=['🍎','🐱','☀️','🌙','🌼','🧸','🚗','🍓'];
+let mode='number', answer=0, score=0, locked=false;
+const $=id=>document.getElementById(id);
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function ask(){locked=false;$('feedback').textContent='';$('feedback').className='feedback';$('choices').replaceChildren();
+ if(mode==='number'){
+   const n=1+Math.floor(Math.random()*5), fruit=emojis[Math.floor(Math.random()*emojis.length)];answer=n;$('prompt').textContent='Kaç tane var?';$('question').textContent=fruit.repeat(n);$('question').style.fontSize='clamp(52px,12vw,86px)';
+   const opts=shuffle([n,...new Set([1+Math.floor(Math.random()*5),1+Math.floor(Math.random()*5),1+Math.floor(Math.random()*5)])]).slice(0,4);if(!opts.includes(n))opts[0]=n;shuffle(opts).forEach(x=>addChoice(x));
+ } else {
+   const letter=letters[Math.floor(Math.random()*letters.length)];answer=letter;$('prompt').textContent='Bu hangi harf?';$('question').textContent=letter;$('question').style.fontSize='clamp(88px,20vw,150px)';
+   const pool=letters.filter(x=>x!==letter);shuffle([letter,...shuffle(pool).slice(0,3)]).forEach(x=>addChoice(x));
+ }
+}
+function addChoice(value){const b=document.createElement('button');b.className='choice';b.textContent=value;b.setAttribute('aria-label',String(value));b.onclick=()=>check(value);$('choices').append(b)}
+function check(value){if(locked)return;if(String(value)===String(answer)){locked=true;score++;$('score').textContent=`${score} ⭐`;$('feedback').textContent=['Harika! 🎉','Süpersin! 🌟','Doğru bildin! 👏','Aferin sana! 🥳'][Math.floor(Math.random()*4)];$('feedback').className='feedback good';}else{$('feedback').textContent='Bir daha dene! 💛';$('feedback').className='feedback try';}}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));ask()}));$('next').addEventListener('click',ask);ask();
+</script>
+</body></html>
