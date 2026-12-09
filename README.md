@@ -28,8 +28,10 @@
 | 🔤 Harf Bahçesi | Harf avı | Gösterilen büyük harfi seçenekler arasından bulur. |
 | 🔤 Harf Bahçesi | İlk harfi bul | Resim ve kelimenin başındaki harfi seçer. |
 | 🔤 Harf Bahçesi | Kelimeyi keşfet | Seçilen harfle başlayan resmi ve kelimeyi bulur. |
+| 🃏 Hafıza Oyunu | Sayı kartları | Kartlar kısa süre açık kalır; sayı ile aynı miktardaki nesneyi eşleştirir. |
+| 🃏 Hafıza Oyunu | Harf kartları | Harf kartını o harfle başlayan kelime ve resimle eşleştirir. |
 
-Her doğru cevap yıldız ve seri puanı kazandırır. Yanlış cevapta çocuk yeniden deneyebilir. Sorular her turda değişir.
+Her doğru cevap yıldız ve seri puanı kazandırır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen seçimler bir can götürür. Üç yanlışta yeni tur otomatik başlar.
 
 ## Oyna
 
@@ -37,7 +39,7 @@ Her doğru cevap yıldız ve seri puanı kazandırır. Yanlış cevapta çocuk y
 
 **Çevrim dışı:** Bu depodaki `index.html` dosyasını güncel bir tarayıcıda aç. Kurulum, paket yöneticisi veya ek bağımlılık gerekmez.
 
-## Ekran görüntüsü
+## Kapak görseli
 
 Oyun tek sayfada çalışır; telefon, tablet ve bilgisayar ekranlarına uyum sağlar. README’deki kapak görseli depodaki [`assets/minik-eller-banner.svg`](assets/minik-eller-banner.svg) dosyasından yüklenir.
 
