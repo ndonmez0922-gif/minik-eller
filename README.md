@@ -1,32 +1,53 @@
-# Minik Eller
+<div align="center">
+  <img src="assets/minik-eller-banner.svg" alt="Minik Eller — sayılar ve harflerle neşeli bir öğrenme yolculuğu" width="100%">
+  <br>
+  <strong>Okul öncesi çocuklar için oyunla öğrenme</strong>
+  <br><br>
+  <a href="https://ndonmez0922-gif.github.io/minik-eller/"><strong>🎮 Oyunu şimdi oyna</strong></a>
+</div>
 
-Okul öncesi çocukların sayıları ve harfleri oyun yoluyla keşfetmesine yardımcı olan, Türkçe ve tarayıcıda çalışan mini öğrenme oyunu.
+<br>
 
-## Oyun
+<div align="center">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-tek%20dosya-orange?style=for-the-badge&logo=html5&logoColor=white">
+  <img alt="Kurulum gerektirmez" src="https://img.shields.io/badge/Kurulum-yok-54b889?style=for-the-badge">
+  <img alt="Dil Türkçe" src="https://img.shields.io/badge/Dil-Türkçe-7864ea?style=for-the-badge">
+</div>
 
-Minik Eller iki kısa etkinlik sunar:
+## Minik Eller nedir?
 
-- **Sayılar:** 1–5 arasındaki miktarları nesneleri sayarak bulma.
-- **Harfler:** Türk alfabesinden seçilen büyük harfleri tanıma.
+**Minik Eller**, 4–6 yaş grubu çocukların sayıları, sayı sıralarını ve harfleri kendi hızlarında keşfetmeleri için hazırlanmış renkli bir tarayıcı oyunudur. Büyük dokunma alanları, kısa yönergeler ve anında teşvikle çocukların tek başına ya da bir yetişkin eşliğinde rahatça oynaması amaçlanır.
 
-Çocuk doğru cevap verdikçe yıldız kazanır. Yanlış cevapta yeniden denemesi için teşvik edilir. Arayüz büyük, renkli ve dokunmatik ekranlarda rahat kullanılacak şekilde tasarlanmıştır.
+## Mini oyunlar
 
-## Başlamak
+| Alan | Etkinlik | Çocuk ne yapar? |
+| --- | --- | --- |
+| 🔢 Sayı Dünyası | Nesneleri say | Resimdeki nesneleri sayıp doğru sayıyı seçer. |
+| 🔢 Sayı Dünyası | Sayıyı eşleştir | Bir sayı kartını aynı miktardaki nesne grubuyla eşleştirir. |
+| 🔢 Sayı Dünyası | Sayı dizisi | 1–10 arasındaki dizide eksik kalan sayıyı bulur. |
+| 🔤 Harf Bahçesi | Harf avı | Gösterilen büyük harfi seçenekler arasından bulur. |
+| 🔤 Harf Bahçesi | İlk harfi bul | Resim ve kelimenin başındaki harfi seçer. |
+| 🔤 Harf Bahçesi | Kelimeyi keşfet | Seçilen harfle başlayan resmi ve kelimeyi bulur. |
 
-Oyunu çevrimdışı kullanmak için `index.html` dosyasını güncel bir tarayıcıda açın. Kurulum, paket yöneticisi veya ek bağımlılık gerekmez.
+Her doğru cevap yıldız ve seri puanı kazandırır. Yanlış cevapta çocuk yeniden deneyebilir. Sorular her turda değişir.
 
-## GitHub Pages ile yayınlama
+## Oyna
 
-Bu depo GitHub Pages için yapılandırılmıştır. Site, `main` dalındaki kök dizinden sunulur. Yayın etkinleştiğinde oyun şu adreste açılır:
+**Çevrim içi:** [Minik Eller’i tarayıcıda aç](https://ndonmez0922-gif.github.io/minik-eller/)
 
-<https://ndonmez0922-gif.github.io/minik-eller/>
+**Çevrim dışı:** Bu depodaki `index.html` dosyasını güncel bir tarayıcıda aç. Kurulum, paket yöneticisi veya ek bağımlılık gerekmez.
 
-İlk derleme birkaç dakika sürebilir. Yayın durumunu deponun **Settings → Pages** veya **Actions** bölümlerinden takip edebilirsiniz.
+## Ekran görüntüsü
+
+Oyun tek sayfada çalışır; telefon, tablet ve bilgisayar ekranlarına uyum sağlar. README’deki kapak görseli depodaki [`assets/minik-eller-banner.svg`](assets/minik-eller-banner.svg) dosyasından yüklenir.
 
 ## Teknoloji
 
-- HTML
-- CSS
-- Vanilla JavaScript
+- HTML, CSS ve saf JavaScript
+- Harici kütüphane veya hesap gerektirmez
+- Türkçe karakterlerle uyumlu harf ve kelime etkinlikleri
+- GitHub Pages üzerinden yayın
 
-Her şey tek bir `index.html` dosyasındadır; kaynak kodu incelemek ve düzenlemek kolaydır.
+## Katkı ve kullanım
+
+Geri bildirim ve yeni etkinlik fikirleri için GitHub’da bir **Issue** açabilirsin. Bu depoya özel bir açık kaynak lisansı eklenmemiştir; kullanım veya yeniden dağıtım için depo sahibinden izin alın.

@@ -2,46 +2,82 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Minik Öğrenenler</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff8eb">
+<meta name="description" content="Okul öncesi çocuklar için sayılar, sayı dizileri ve harflerle eğlenceli öğrenme oyunları.">
+<title>Minik Eller — Öğren, keşfet, eğlen!</title>
 <style>
-:root{--ink:#28324b;--paper:#fffdf7;--pink:#ff8298;--blue:#70c9ef;--yellow:#ffd75e;--green:#7cd9a5;--purple:#a895ef}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#fff6dc,#f4edff 55%,#eafaff);font-family:"Trebuchet MS",system-ui,sans-serif;color:var(--ink);display:flex;justify-content:center;padding:22px}
-.app{width:min(920px,100%);background:var(--paper);border:5px solid white;border-radius:32px;box-shadow:0 18px 55px #5d56831c;padding:clamp(18px,4vw,36px);align-self:center}
-header{text-align:center}.sun{font-size:42px;display:block}h1{font-size:clamp(28px,5vw,44px);margin:4px 0;color:#6456a6}header p{margin:0 0 24px;color:#66708b;font-size:17px}
-.tabs{display:flex;justify-content:center;gap:12px;margin-bottom:20px}.tab{border:0;border-radius:18px;padding:13px 22px;font-weight:800;font-size:18px;color:var(--ink);cursor:pointer;background:#eeeaf9;transition:.15s}.tab.active{background:var(--purple);color:white;transform:translateY(-2px);box-shadow:0 5px 0 #8575d2}.tab:hover{filter:brightness(.98)}
-.panel{border-radius:26px;background:#f5f2ff;padding:clamp(18px,4vw,30px);text-align:center;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center}.prompt{font-weight:800;font-size:clamp(20px,3vw,25px);margin:0 0 20px}.big{font-size:clamp(88px,20vw,150px);line-height:1;margin:2px 0 20px;color:#6456a6;text-shadow:0 5px 0 #ded8ff}.choices{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.choice{min-width:76px;min-height:72px;border:0;border-radius:20px;background:white;color:var(--ink);font-size:32px;font-weight:900;box-shadow:0 5px 0 #d9d5e8;cursor:pointer;padding:8px 18px;transition:transform .12s,box-shadow .12s}.choice:hover{transform:translateY(-3px);box-shadow:0 8px 0 #d9d5e8}.choice:active{transform:translateY(2px);box-shadow:0 2px 0 #d9d5e8}.choice:focus-visible,.tab:focus-visible,.next:focus-visible{outline:4px solid #333;outline-offset:3px}
-.feedback{height:34px;margin:17px 0 0;font-size:21px;font-weight:900}.feedback.good{color:#25875a}.feedback.try{color:#c77423}.next{border:0;border-radius:16px;background:var(--yellow);color:#594820;font-size:17px;font-weight:900;padding:12px 20px;cursor:pointer;box-shadow:0 4px 0 #e9bd40;margin-top:6px}.next:hover{transform:translateY(-1px)}.score{margin-top:18px;font-weight:800;color:#77809a}.stars{color:#efae28;letter-spacing:4px}.hint{font-size:14px;color:#737d95;margin:15px 0 0}
-@media(max-width:520px){body{padding:10px}.app{border-radius:24px}.tab{flex:1;padding:12px 8px;font-size:16px}.panel{min-height:350px}.choice{min-width:65px;min-height:65px}}
+:root{--ink:#27334b;--muted:#738099;--purple:#725be5;--pink:#ff8298;--blue:#71c7ed;--yellow:#ffd45a;--green:#69d2a0;--white:#fff;--shadow:0 12px 32px #554b8714}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 10%,#fff0c4 0,transparent 30%),radial-gradient(ellipse at 94% 18%,#dff7ff 0,transparent 32%),linear-gradient(135deg,#fffaf1,#f7f2ff 55%,#effaff);font-family:"Trebuchet MS",ui-rounded,system-ui,sans-serif;color:var(--ink);padding:22px;display:flex;justify-content:center}
+button{font:inherit}.app{width:min(1050px,100%);align-self:center}.topline{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 19px;padding:0 6px}.brand{display:flex;align-items:center;gap:12px}.brandmark{width:54px;height:54px;border-radius:20px;background:linear-gradient(140deg,#8873f3,#b5a7ff);display:grid;place-items:center;color:#fff;font-size:29px;box-shadow:0 6px 0 #6e5acc}.brand h1{font-size:clamp(24px,4vw,34px);line-height:1;margin:0;color:#5546a5;letter-spacing:-.7px}.brand p{margin:5px 0 0;color:var(--muted);font-size:14px}.stats{display:flex;gap:9px}.stat{background:#fff;border-radius:16px;padding:9px 14px;box-shadow:var(--shadow);font-size:14px;font-weight:900;white-space:nowrap}.stat strong{color:#e6a700;font-size:17px}.hero{position:relative;overflow:hidden;border-radius:30px;padding:clamp(19px,4vw,32px);background:linear-gradient(115deg,#7864ea,#9c7cf0 56%,#bf9af3);color:#fff;box-shadow:0 10px 0 #7057cf,0 18px 36px #624da521;margin-bottom:24px}.hero:after{content:"✦  ·  ✧";position:absolute;right:20px;top:9px;color:#ffffff65;font-size:45px;letter-spacing:14px;transform:rotate(-12deg)}.hero h2{position:relative;z-index:1;font-size:clamp(23px,4vw,34px);margin:0 0 7px;max-width:600px}.hero p{position:relative;z-index:1;margin:0;color:#f5f1ff;font-weight:600;font-size:16px}.hero .doodle{position:absolute;right:38px;bottom:-23px;font-size:104px;transform:rotate(-12deg);opacity:.93;filter:drop-shadow(0 7px 0 #6149c777)}
+.category{display:flex;justify-content:center;gap:12px;margin:0 0 16px}.category button{border:2px solid #fff;background:#ffffffa8;border-radius:18px;padding:12px 23px;color:#65718b;font-weight:900;font-size:17px;cursor:pointer;box-shadow:var(--shadow);transition:.18s}.category button:hover{transform:translateY(-2px)}.category button.active{background:#fff;color:#5645b0;border-color:#d3cafc;box-shadow:0 4px 0 #cfc5fb}.activitybar{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:0 auto 16px}.activitybar button{border:0;border-radius:999px;background:#ffffffc9;padding:10px 16px;color:#536078;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 3px 9px #3a36650d;transition:.16s}.activitybar button.active{background:#ffd765;color:#5d4c16;box-shadow:0 4px 0 #efbd3e}.activitybar button:hover{transform:translateY(-2px)}
+.gamecard{background:#fff;border:4px solid #fff;border-radius:30px;padding:clamp(19px,4vw,34px);box-shadow:var(--shadow);min-height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.gamecard:before,.gamecard:after{content:"";position:absolute;border-radius:50%;pointer-events:none;opacity:.65}.gamecard:before{width:170px;height:170px;background:#fff3c6;left:-86px;top:-92px}.gamecard:after{width:130px;height:130px;background:#e7e1ff;right:-67px;bottom:-65px}.gamecontent{position:relative;z-index:1;width:100%;display:flex;flex-direction:column;align-items:center}.badge{display:inline-flex;align-items:center;gap:7px;border-radius:99px;padding:7px 12px;background:#f2efff;color:#6857bc;font-size:13px;font-weight:900;margin-bottom:13px}.prompt{font-size:clamp(21px,4vw,29px);font-weight:900;margin:0 0 19px;line-height:1.25}.stage{min-height:120px;max-width:100%;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;margin:0 0 20px}.stage.counting{max-width:630px}.object{font-size:clamp(34px,7vw,58px);line-height:1.08;filter:drop-shadow(0 3px 0 #fff0bd);animation:pop .3s both}.heroletter{font-size:clamp(86px,17vw,138px);line-height:1;color:#705ce0;font-weight:1000;text-shadow:0 7px 0 #e7e0ff;animation:bob 2.4s ease-in-out infinite}.wordpic{font-size:clamp(70px,14vw,106px);line-height:1}.wordlabel{font-size:19px;font-weight:900;color:#707c91;margin-top:7px}.sequence{display:flex;align-items:center;justify-content:center;gap:clamp(5px,2vw,13px);flex-wrap:wrap}.seqnum{width:clamp(48px,9vw,70px);height:clamp(55px,10vw,76px);display:grid;place-items:center;background:#fff6db;border-radius:19px;color:#6753cb;font-size:clamp(25px,5vw,35px);font-weight:1000;box-shadow:0 4px 0 #f1dda3}.seqnum.missing{background:#f0edff;color:#9587dd;box-shadow:0 4px 0 #d9d1ff}.choices{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;max-width:100%}.choice{min-width:70px;min-height:65px;border:2px solid #eeeaf8;border-radius:19px;background:#fff;color:var(--ink);font-size:28px;font-weight:1000;box-shadow:0 5px 0 #e3dfed;cursor:pointer;padding:9px 16px;transition:transform .14s,box-shadow .14s,border-color .14s}.choice:hover{transform:translateY(-3px);box-shadow:0 8px 0 #e3dfed;border-color:#cfc5ff}.choice:active{transform:translateY(2px);box-shadow:0 2px 0 #e3dfed}.choice.objectChoice{font-size:clamp(25px,4vw,37px);min-width:100px;min-height:78px;max-width:170px}.choice.wordChoice{font-size:20px;min-width:130px;min-height:100px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.choice.wordChoice span:first-child{font-size:36px}.choice.wordChoice span:last-child{font-size:15px}.choice:focus-visible,.category button:focus-visible,.activitybar button:focus-visible,.next:focus-visible{outline:4px solid #26324b;outline-offset:3px}.feedback{min-height:32px;margin:16px 0 8px;font-weight:1000;font-size:20px}.feedback.good{color:#23895b;animation:pop .25s}.feedback.try{color:#c47b24}.next{border:0;border-radius:15px;background:#ffcf4e;color:#5c4913;font-weight:1000;padding:12px 20px;box-shadow:0 5px 0 #e9b631;cursor:pointer;transition:.15s}.next:hover{transform:translateY(-2px);box-shadow:0 7px 0 #e9b631}.next:active{transform:translateY(2px);box-shadow:0 2px 0 #e9b631}.footnote{text-align:center;color:#7d879a;font-size:13px;margin:19px 0 0}.sparkle{color:#ffb91e}
+@keyframes pop{from{transform:scale(.82);opacity:.45}to{transform:scale(1);opacity:1}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(max-width:650px){body{padding:13px}.topline{align-items:flex-start}.stats{gap:5px;flex-direction:column}.stat{padding:7px 10px;text-align:right;font-size:12px}.hero{border-radius:24px}.hero .doodle{font-size:68px;right:19px;bottom:-10px}.hero p{max-width:72%}.gamecard{min-height:390px;border-radius:25px}.category button{flex:1;padding:11px 8px;font-size:15px}.choice{min-width:57px;min-height:58px;padding:8px 12px}.choice.objectChoice{min-width:78px}.activitybar button{font-size:13px;padding:9px 13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
 <main class="app">
-<header><span class="sun" aria-hidden="true">🌈</span><h1>Minik Öğrenenler</h1><p>Sayıları ve harfleri keşfetmeye hazır mısın?</p></header>
-<nav class="tabs" aria-label="Etkinlik seç"><button class="tab active" data-mode="number">🔢 Sayılar</button><button class="tab" data-mode="letter">🔤 Harfler</button></nav>
-<section class="panel" aria-live="polite">
-<p class="prompt" id="prompt">Kaç tane yıldız var?</p><div class="big" id="question">⭐⭐⭐</div><div class="choices" id="choices"></div><p class="feedback" id="feedback" aria-live="assertive"></p><button class="next" id="next">Yeni soru ✨</button>
-</section>
-<div class="score">Doğru cevaplar: <span class="stars" id="score">0 ⭐</span></div>
-<p class="hint">Bir cevaba dokun ya da tıkla. İstediğin zaman yeni soru seçebilirsin!</p>
+  <div class="topline">
+    <div class="brand"><div class="brandmark" aria-hidden="true">✋</div><div><h1>Minik Eller</h1><p>Öğren, keşfet, eğlen!</p></div></div>
+    <div class="stats" aria-label="Oyun puanı"><div class="stat">Yıldız <strong id="score">0 ⭐</strong></div><div class="stat">Seri <strong id="streak">0 🔥</strong></div></div>
+  </div>
+  <section class="hero"><h2>Bugün neler keşfedeceğiz?</h2><p>Sayılar ve harflerle eğlenceli mini oyunlar seni bekliyor.</p><span class="doodle" aria-hidden="true">🌈</span></section>
+  <nav class="category" aria-label="Oyun alanı"><button class="active" data-category="numbers">🔢 Sayı Dünyası</button><button data-category="letters">🔤 Harf Bahçesi</button></nav>
+  <nav class="activitybar" id="activities" aria-label="Mini oyun seç"></nav>
+  <section class="gamecard" aria-live="polite">
+    <div class="gamecontent">
+      <span class="badge" id="badge">✨ Mini oyun</span>
+      <p class="prompt" id="prompt"></p>
+      <div class="stage" id="stage" aria-label="Soru görseli"></div>
+      <div class="choices" id="choices"></div>
+      <p class="feedback" id="feedback" aria-live="assertive"></p>
+      <button class="next" id="next">Yeni soru <span class="sparkle">✦</span></button>
+    </div>
+  </section>
+  <p class="footnote">✨ Her doğru cevapta bir yıldız kazanırsın. Yanlış cevapta yeniden deneyebilirsin!</p>
 </main>
 <script>
-const letters=['A','E','İ','O','U','L','M','N','K','T','S','B','D','R'];
-const emojis=['🍎','🐱','☀️','🌙','🌼','🧸','🚗','🍓'];
-let mode='number', answer=0, score=0, locked=false;
+const numbers=[
+ {id:'count',label:'Nesneleri say',icon:'🍓'},
+ {id:'match',label:'Sayıyı eşleştir',icon:'🧩'},
+ {id:'sequence',label:'Sayı dizisi',icon:'🔎'}
+];
+const lettersModes=[
+ {id:'identify',label:'Harf avı',icon:'🔍'},
+ {id:'initial',label:'İlk harfi bul',icon:'🗣️'},
+ {id:'word',label:'Kelimeyi keşfet',icon:'📚'}
+];
+const alphabet=['A','B','C','Ç','D','E','F','G','Ğ','H','I','İ','J','K','L','M','N','O','Ö','P','R','S','Ş','T','U','Ü','V','Y','Z'];
+const objects=[
+ {emoji:'🍎',word:'Elma',first:'E'},{emoji:'🐱',word:'Kedi',first:'K'},{emoji:'🌼',word:'Çiçek',first:'Ç'},
+ {emoji:'☀️',word:'Güneş',first:'G'},{emoji:'🌙',word:'Ay',first:'A'},{emoji:'🍇',word:'Üzüm',first:'Ü'},
+ {emoji:'🚂',word:'Tren',first:'T'},{emoji:'⚽',word:'Top',first:'T'},{emoji:'🐟',word:'Balık',first:'B'},
+ {emoji:'🍞',word:'Ekmek',first:'E'},{emoji:'🚗',word:'Araba',first:'A'},{emoji:'⭐',word:'Yıldız',first:'Y'},
+ {emoji:'🐰',word:'Tavşan',first:'T'},{emoji:'🧀',word:'Peynir',first:'P'},{emoji:'🍋',word:'Limon',first:'L'},
+ {emoji:'🦆',word:'Ördek',first:'Ö'},{emoji:'🪁',word:'Uçurtma',first:'U'},{emoji:'🐢',word:'Kaplumbağa',first:'K'}
+];
+const numbersTR=['bir','iki','üç','dört','beş','altı','yedi','sekiz','dokuz','on'];
+let category='numbers', activity='count', answer=null, score=0, streak=0, locked=false;
 const $=id=>document.getElementById(id);
+function random(max){return Math.floor(Math.random()*max)}
+function pick(a){return a[random(a.length)]}
 function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
-function ask(){locked=false;$('feedback').textContent='';$('feedback').className='feedback';$('choices').replaceChildren();
- if(mode==='number'){
-   const n=1+Math.floor(Math.random()*5), fruit=emojis[Math.floor(Math.random()*emojis.length)];answer=n;$('prompt').textContent='Kaç tane var?';$('question').textContent=fruit.repeat(n);$('question').style.fontSize='clamp(52px,12vw,86px)';
-   const opts=shuffle([n,...new Set([1+Math.floor(Math.random()*5),1+Math.floor(Math.random()*5),1+Math.floor(Math.random()*5)])]).slice(0,4);if(!opts.includes(n))opts[0]=n;shuffle(opts).forEach(x=>addChoice(x));
- } else {
-   const letter=letters[Math.floor(Math.random()*letters.length)];answer=letter;$('prompt').textContent='Bu hangi harf?';$('question').textContent=letter;$('question').style.fontSize='clamp(88px,20vw,150px)';
-   const pool=letters.filter(x=>x!==letter);shuffle([letter,...shuffle(pool).slice(0,3)]).forEach(x=>addChoice(x));
- }
-}
-function addChoice(value){const b=document.createElement('button');b.className='choice';b.textContent=value;b.setAttribute('aria-label',String(value));b.onclick=()=>check(value);$('choices').append(b)}
-function check(value){if(locked)return;if(String(value)===String(answer)){locked=true;score++;$('score').textContent=`${score} ⭐`;$('feedback').textContent=['Harika! 🎉','Süpersin! 🌟','Doğru bildin! 👏','Aferin sana! 🥳'][Math.floor(Math.random()*4)];$('feedback').className='feedback good';}else{$('feedback').textContent='Bir daha dene! 💛';$('feedback').className='feedback try';}}
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));ask()}));$('next').addEventListener('click',ask);ask();
+function uniqueOptions(correct,pool,total=4){return shuffle([correct,...shuffle(pool.filter(x=>x!==correct)).slice(0,total-1)])}
+function setCategory(next){category=next;activity=category==='numbers'?'count':'identify';document.querySelectorAll('[data-category]').forEach(b=>b.classList.toggle('active',b.dataset.category===category));renderActivities();ask()}
+function renderActivities(){const items=category==='numbers'?numbers:lettersModes;const bar=$('activities');bar.replaceChildren();items.forEach(item=>{const b=document.createElement('button');b.type='button';b.textContent=`${item.icon} ${item.label}`;b.className=item.id===activity?'active':'';b.setAttribute('aria-pressed',String(item.id===activity));b.onclick=()=>{activity=item.id;renderActivities();ask()};bar.append(b)})}
+function setQuestion(prompt,badge){$('prompt').textContent=prompt;$('badge').textContent=badge;$('stage').replaceChildren();$('stage').className='stage';$('choices').replaceChildren();$('feedback').textContent='';$('feedback').className='feedback';locked=false}
+function addChoice(label,value,extraClass='',visual=''){const b=document.createElement('button');b.type='button';b.className=`choice ${extraClass}`.trim();b.setAttribute('aria-label',label);if(visual){b.innerHTML=visual}else{b.textContent=label}b.onclick=()=>check(value);$('choices').append(b)}
+function showCount(){const n=1+random(10), item=pick(objects);answer=n;setQuestion('Kaç tane var?','🔢 Say ve bul');$('stage').classList.add('counting');for(let i=0;i<n;i++){const s=document.createElement('span');s.className='object';s.textContent=item.emoji;s.style.animationDelay=`${i*35}ms`;$('stage').append(s)}for(const x of shuffle([n,...shuffle(Array.from({length:10},(_,i)=>i+1).filter(x=>x!==n)).slice(0,3)]))addChoice(String(x),x)}
+function showMatch(){const n=1+random(10), item=pick(objects);answer=n;setQuestion(`${numbersTR[n-1].toLocaleUpperCase('tr-TR')} sayısını bul!`,'🧩 Sayı kartı');const num=document.createElement('div');num.className='heroletter';num.textContent=n;$('stage').append(num);for(const x of uniqueOptions(n,Array.from({length:10},(_,i)=>i+1)))addChoice(`${numbersTR[x-1]} tane ${item.word.toLocaleLowerCase('tr-TR')}`,x,'objectChoice',`<span>${item.emoji.repeat(x)}</span>`)}
+function showSequence(){const start=1+random(6),seq=Array.from({length:5},(_,i)=>start+i),missing=random(seq.length);answer=seq[missing];setQuestion('Sayı dizisinde hangi sayı eksik?','🔎 Sıradaki sayı');const row=document.createElement('div');row.className='sequence';seq.forEach((n,i)=>{const box=document.createElement('span');box.className='seqnum'+(i===missing?' missing':'');box.textContent=i===missing?'?':n;row.append(box)});$('stage').append(row);const pool=Array.from({length:10},(_,i)=>i+1);uniqueOptions(answer,pool).forEach(x=>addChoice(String(x),x))}
+function showIdentify(){const letter=pick(alphabet);answer=letter;setQuestion(`${letter} harfini bul!`,'🔍 Harf avı');const icon=pick(objects);const em=document.createElement('div');em.className='heroletter';em.textContent=letter;$('stage').append(em);uniqueOptions(letter,alphabet).forEach(x=>addChoice(x,x))}
+function showInitial(){const obj=pick(objects);answer=obj.first;setQuestion('Bu kelimenin ilk harfi hangisi?','🗣️ İlk sesi dinle ve bul');const picture=document.createElement('div');picture.className='wordpic';picture.textContent=obj.emoji;const label=document.createElement('div');label.className='wordlabel';label.textContent=obj.word;$('stage').append(picture,label);uniqueOptions(answer,alphabet).forEach(x=>addChoice(x,x))}
+function showWord(){const letter=pick([...new Set(objects.map(o=>o.first))]);answer=letter;setQuestion(`${letter} harfiyle başlayan kelimeyi bul!`,'📚 Kelimeyi keşfet');const correct=pick(objects.filter(o=>o.first===letter));const others=shuffle(objects.filter(o=>o.first!==letter)).slice(0,3);shuffle([correct,...others]).forEach(o=>addChoice(`${o.word}`,o===correct?letter:'wrong','wordChoice',`<span>${o.emoji}</span><span>${o.word}</span>`))}
+function ask(){switch(activity){case'count':showCount();break;case'match':showMatch();break;case'sequence':showSequence();break;case'identify':showIdentify();break;case'initial':showInitial();break;case'word':showWord();break}}
+function check(value){if(locked)return;if(value===answer){locked=true;score++;streak++;$('score').textContent=`${score} ⭐`;$('streak').textContent=`${streak} 🔥`;$('feedback').textContent=pick(['Harika! 🌟','Aferin sana! 🎉','Süpersin! 👏','Doğru bildin! 🥳']);$('feedback').className='feedback good'}else{streak=0;$('streak').textContent='0 🔥';$('feedback').textContent='Bir daha dene, yapabilirsin! 💛';$('feedback').className='feedback try'}}
+document.querySelectorAll('[data-category]').forEach(b=>b.addEventListener('click',()=>setCategory(b.dataset.category)));$('next').addEventListener('click',ask);renderActivities();ask();
 </script>
-</body></html>
+</body>
+</html>
