@@ -31,7 +31,7 @@
 | 🃏 Hafıza Oyunu | Hayvan resimleri | Kartları gör, kapandıktan sonra aynı hayvan resimlerini eşleştir. |
 | 🃏 Hafıza Oyunu | Yiyecek resimleri | Aynı meyve resimlerinin iki kartını bul. |
 
-Doğru cevaplarda soru kendiliğinden ilerler; yanlış cevapta doğru seçenek kısa süre gösterilir. Her doğru cevap yıldız ve seri puanı kazandırır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen resimler bir hak götürür. Üç yanlışta kartlar karıştırılır ve yeni tur başlar.
+Doğru cevaplarda soru kendiliğinden ilerler; yanlış cevapta doğru seçenek kısa süre gösterilir. Her doğru cevap yıldız ve seri puanı kazandırır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen resimler bir hak götürür. Her turda geniş resim havuzundan farklı görseller seçilir. Üç yanlışta kartlar karıştırılır ve yeni tur başlar.
 
 ## Oyna
 
