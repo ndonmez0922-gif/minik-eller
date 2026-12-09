@@ -28,10 +28,10 @@
 | 🔤 Harf Bahçesi | Harf avı | Gösterilen büyük harfi seçenekler arasından bulur. |
 | 🔤 Harf Bahçesi | İlk harfi bul | Resim ve kelimenin başındaki harfi seçer. |
 | 🔤 Harf Bahçesi | Kelimeyi keşfet | Seçilen harfle başlayan resmi ve kelimeyi bulur. |
-| 🃏 Hafıza Oyunu | Sayı kartları | Kartlar kısa süre açık kalır; sayı ile aynı miktardaki nesneyi eşleştirir. |
-| 🃏 Hafıza Oyunu | Harf kartları | Harf kartını o harfle başlayan kelime ve resimle eşleştirir. |
+| 🃏 Hafıza Oyunu | Hayvan resimleri | Kartları gör, kapandıktan sonra aynı hayvan resimlerini eşleştir. |
+| 🃏 Hafıza Oyunu | Yiyecek resimleri | Aynı meyve resimlerinin iki kartını bul. |
 
-Her doğru cevap yıldız ve seri puanı kazandırır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen seçimler bir can götürür. Üç yanlışta yeni tur otomatik başlar.
+Doğru cevaplarda soru kendiliğinden ilerler; yanlış cevapta doğru seçenek kısa süre gösterilir. Her doğru cevap yıldız ve seri puanı kazandırır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen resimler bir hak götürür. Üç yanlışta kartlar karıştırılır ve yeni tur başlar.
 
 ## Oyna
 
