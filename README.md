@@ -16,7 +16,7 @@
 
 ## Minik Eller nedir?
 
-**Minik Eller**, 4–6 yaş grubu çocukların sayıları, sayı sıralarını ve harfleri kendi hızlarında keşfetmeleri için hazırlanmış renkli bir tarayıcı oyunudur. Büyük dokunma alanları, kısa yönergeler ve anında teşvikle çocukların tek başına ya da bir yetişkin eşliğinde rahatça oynaması amaçlanır.
+**Minik Eller**, 4–6 yaş grubu çocukların sayıları, sayı sıralarını, harfleri ve nesneleri saymayı kendi hızlarında keşfetmeleri için hazırlanmış renkli bir tarayıcı oyunudur. Büyük dokunma alanları, kısa yönergeler ve anında teşvikle çocukların tek başına ya da bir yetişkin eşliğinde rahatça oynaması amaçlanır.
 
 ## Mini oyunlar
 
@@ -29,9 +29,11 @@
 | 🔤 Harf Bahçesi | İlk harfi bul | Resim ve kelimenin başındaki harfi seçer. |
 | 🔤 Harf Bahçesi | Kelimeyi keşfet | Seçilen harfle başlayan resmi ve kelimeyi bulur. |
 | 🃏 Hafıza Oyunu | Hayvan resimleri | Kartları gör, kapandıktan sonra aynı hayvan resimlerini eşleştir. |
-| 🃏 Hafıza Oyunu | Yiyecek resimleri | Aynı meyve resimlerinin iki kartını bul. |
+| 🃏 Hafıza Oyunu | Yiyecek resimleri | Aynı yiyecek resimlerinin iki kartını bul. |
+| 🚚 Tır Macerası | Tıra yük yükle | Nesne grubunu sayıp yükü aynı numaralı tır bölmesine sürükler veya dokunarak taşır. Üç yanlışta yeni tur başlar. |
+| 🚚 Tır Macerası | Tırla yola çık | Yol kenarındaki balık, taş ve başka nesneleri sayar. Doğru cevap yakıt kazandırır ve tır yoluna devam eder. |
 
-Doğru cevaplarda soru kendiliğinden ilerler; yanlış cevapta doğru seçenek kısa süre gösterilir. Her doğru cevap yıldız ve seri puanı kazandırır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen resimler bir hak götürür. Her turda geniş resim havuzundan farklı görseller seçilir. Üç yanlışta kartlar karıştırılır ve yeni tur başlar.
+Doğru cevaplarda soru kendiliğinden ilerler; yanlış cevapta doğru seçenek kısa süre gösterilir. Her doğru cevap kısa ve neşeli bir melodiyle kutlanır; oyuncu yıldız ve seri puanı kazanır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen resimler bir hak götürür. Her turda geniş resim havuzundan farklı görseller seçilir. Üç yanlışta kartlar karıştırılır ve yeni tur başlar.
 
 ## Android'e uygulama olarak yükleme
 
