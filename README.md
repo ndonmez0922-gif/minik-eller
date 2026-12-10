@@ -30,8 +30,8 @@
 | 🔤 Harf Bahçesi | Kelimeyi keşfet | Seçilen harfle başlayan resmi ve kelimeyi bulur. |
 | 🃏 Hafıza Oyunu | Hayvan resimleri | Kartları gör, kapandıktan sonra aynı hayvan resimlerini eşleştir. |
 | 🃏 Hafıza Oyunu | Yiyecek resimleri | Aynı yiyecek resimlerinin iki kartını bul. |
-| 🚚 Tır Macerası | Tıra yük yükle | Nesne grubunu sayıp yükü aynı numaralı tır bölmesine sürükler veya dokunarak taşır. Üç yanlışta yeni tur başlar. |
-| 🚚 Tır Macerası | Tırla yola çık | Yol kenarındaki balık, taş ve başka nesneleri sayar. Doğru cevap yakıt kazandırır ve tır yoluna devam eder. |
+| 🚚 Tır Macerası | Tıra yük yükle | Elmayı ya da başka bir yükü tutup büyük dorsedeki eşleşen numaralı yere sürükler. Üç yanlışta yeni tur başlar. |
+| 🚚 Tır Macerası | Tırla yola çık | Klavyedeki ↑/boşluk tuşuyla veya ekrandaki gaz, sağ ve sol düğmeleriyle tırı sürer. Yakıt bitince üç sayma sorusu cevaplar; her doğru cevap bir yakıt puanı kazandırır. Üç doğru cevap üç, bir yanlış cevap iki yakıt puanı verir. |
 
 Doğru cevaplarda soru kendiliğinden ilerler; yanlış cevapta doğru seçenek kısa süre gösterilir. Her doğru cevap kısa ve neşeli bir melodiyle kutlanır; oyuncu yıldız ve seri puanı kazanır. Hafıza oyununda kartlar başlangıçta 4 saniye görünür; eşleşmeyen resimler bir hak götürür. Her turda geniş resim havuzundan farklı görseller seçilir. Üç yanlışta kartlar karıştırılır ve yeni tur başlar.
 
